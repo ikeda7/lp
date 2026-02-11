@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1653605864 source:c:\users\gutis\onedrive\Área de trabalho\unesp\3º semestre\linguagens de programação\trabalho semestral\trabalholp\main.cpp
+	<iostream>
+	"Simpletron.c"
+
+1661812236 c:\users\gutis\onedrive\Área de trabalho\unesp\3º semestre\linguagens de programação\trabalho semestral\trabalholp\simpletron.c
+	"Simpletron.h"
+
+1661812236 c:\users\gutis\onedrive\Área de trabalho\unesp\3º semestre\linguagens de programação\trabalho semestral\trabalholp\simpletron.h
+	<stdio.h>
+
+1719243791 source:g:\meu drive\unesp\7s unesp\lp\simpletron\main.cpp
+	<iostream>
+	"Simpletron.c"
+
+1661812236 g:\meu drive\unesp\7s unesp\lp\simpletron\simpletron.c
+	"Simpletron.h"
+
+1719243770 g:\meu drive\unesp\7s unesp\lp\simpletron\simpletron.h
+	<stdio.h>
+

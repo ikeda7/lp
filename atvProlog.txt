@@ -1,0 +1,15 @@
+digito(D) :- member(D, ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9']).
+sinal(S) :- member(S, ['+', '-']).
+
+digitos([D|T]) :- digito(D), digitos(T).
+digitos([D]) :- digito(D).
+
+parte_inteira([S|Digitos]) :- sinal(S), digitos(Digitos).
+parte_inteira(Digitos) :- digitos(Digitos).
+
+parte_fracionaria(['.'|Digitos]) :- digitos(Digitos).
+
+numero_inteiro(Num) :- parte_inteira(Num).
+numero_real(Num) :- append(Inteiro, Fracao, Num), parte_inteira(Inteiro), parte_fracionaria(Fracao).
+
+numero_valido(Numero) :- atom_chars(Numero, Chars), (numero_inteiro(Chars) ; numero_real(Chars)).
